@@ -3,95 +3,145 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Olivia A. Baine</title>
+<title>Olivia A. Baine | Systems Builder</title>
 
 <style>
-    body {
-        margin: 0;
-        font-family: 'Segoe UI', sans-serif;
-        background: #0f172a;
-        color: #e2e8f0;
-        line-height: 1.6;
-    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    header {
-        text-align: center;
-        padding: 80px 20px;
-        background: linear-gradient(135deg, #1e293b, #0f172a);
-    }
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    scroll-behavior: smooth;
+}
 
-    header h1 {
-        font-size: 3rem;
-        margin: 0;
-        letter-spacing: 1px;
-    }
+header {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
 
-    header p {
-        opacity: 0.8;
-        margin-top: 10px;
-    }
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
 
-    nav {
-        text-align: center;
-        padding: 15px;
-        background: #1e293b;
-        position: sticky;
-        top: 0;
-    }
+header p {
+    margin-top: 10px;
+    opacity: 0.8;
+}
 
-    nav a {
-        color: #38bdf8;
-        text-decoration: none;
-        margin: 0 15px;
-        font-weight: 500;
-    }
+nav {
+    position: sticky;
+    top: 0;
+    background: #1e293b;
+    padding: 15px;
+    text-align: center;
+    z-index: 100;
+}
 
-    nav a:hover {
-        color: white;
-    }
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
 
-    section {
-        padding: 60px 15%;
-    }
+nav a:hover {
+    color: white;
+}
 
-    h2 {
-        border-left: 4px solid #38bdf8;
-        padding-left: 10px;
-        margin-bottom: 25px;
-    }
+section {
+    padding: 80px 15%;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
 
-    .card {
-        background: #1e293b;
-        padding: 20px;
-        margin-bottom: 20px;
-        border-radius: 10px;
-        transition: transform 0.2s ease;
-    }
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
 
-    .card:hover {
-        transform: translateY(-5px);
-    }
+h2 {
+    border-left: 4px solid #38bdf8;
+    padding-left: 12px;
+    margin-bottom: 30px;
+}
 
-    .skills span {
-        display: inline-block;
-        background: #334155;
-        padding: 6px 12px;
-        margin: 5px;
-        border-radius: 20px;
-        font-size: 0.85rem;
-    }
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
 
-    footer {
-        text-align: center;
-        padding: 30px;
-        background: #1e293b;
-        font-size: 0.9rem;
-        opacity: 0.7;
-    }
+.card:hover {
+    transform: translateY(-5px);
+}
 
-    a {
-        color: #38bdf8;
-    }
+.card-content {
+    display: none;
+    margin-top: 15px;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.metrics {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.metric {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.timeline {
+    border-left: 2px solid #38bdf8;
+    padding-left: 20px;
+}
+
+.timeline-item {
+    margin-bottom: 25px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #334155;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin: 6px;
+    font-size: 0.85rem;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #1e293b;
+    opacity: 0.7;
+}
+
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: white;
+}
 </style>
 </head>
 
@@ -99,97 +149,171 @@
 
 <header>
     <h1>Olivia A. Baine</h1>
-    <p>Industrial Systems Engineer • Builder • Systems Thinker</p>
-    <p>Columbus, OH | <a href="mailto:olivia.baine.24@gmail.com">Email Me</a> | 
-    <a href="https://linkedin.com/in/oliviabaine1" target="_blank">LinkedIn</a></p>
+    <p>Industrial Systems Engineer • Founder • Systems Thinker</p>
+    <p>Columbus, OH | 
+    <a href="mailto:olivia.baine.24@gmail.com">Email</a> | 
+    <a href="https://linkedin.com/in/oliviabaine1" target="_blank">LinkedIn</a>
+    </p>
 </header>
 
 <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#leadership">Leadership</a>
+    <a href="#impact">Impact</a>
+    <a href="#experience">Experience</a>
+    <a href="#thinking">How I Think</a>
+    <a href="#timeline">Trajectory</a>
+    <a href="#building">Currently Building</a>
 </nav>
 
-<section id="about">
-    <h2>About</h2>
+<section id="impact">
+    <h2>Impact Metrics</h2>
+    <div class="metrics">
+        <div>
+            <div class="metric" data-target="20">0</div>
+            <p>% Timeline Improvement</p>
+        </div>
+        <div>
+            <div class="metric" data-target="300">0</div>
+            <p>ms App Latency</p>
+        </div>
+        <div>
+            <div class="metric" data-target="25000">0</div>
+            <p>$ Budget Managed</p>
+        </div>
+        <div>
+            <div class="metric" data-target="800">0</div>
+            <p>Users Impacted</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>Startup-Style Case Studies</h2>
+
+    <div class="card">
+        <h3>ForRest Mobile LLC – Co-Founder</h3>
+        <div class="card-content">
+            <p><strong>Problem:</strong> Loneliness-driven anxiety in young adults.</p>
+            <p><strong>Build:</strong> Mobile app + market validation + pitch research.</p>
+            <p><strong>Focus:</strong> Consumer psychology, behavioral engagement, data-driven storytelling.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>J.P. Morgan Chase – AWS Engineering</h3>
+        <div class="card-content">
+            <p><strong>Problem:</strong> Mobile latency bottlenecks.</p>
+            <p><strong>Build:</strong> Config updates + AWS optimization.</p>
+            <p><strong>Result:</strong> Reduced latency to 300ms production-ready deployment.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>OSU Research – Systems PM Model</h3>
+        <div class="card-content">
+            <p><strong>Challenge:</strong> Timeline inefficiencies in research delivery.</p>
+            <p><strong>Solution:</strong> 36-week PM training + tracking infrastructure.</p>
+            <p><strong>Impact:</strong> 20% improvement in deadline adherence.</p>
+        </div>
+    </div>
+
+</section>
+
+<section id="thinking">
+    <h2>How I Think</h2>
     <p>
-        I’m an Honors Industrial Systems Engineering student at The Ohio State University
-        focused on systems management and software innovation.
-        I build scalable processes, optimize operations, and develop technology
-        that actually improves human systems.
+        I approach systems as living architectures — not static workflows.
+        Every process contains feedback loops, friction points, and leverage nodes.
+        My focus is identifying high-impact constraint variables and designing scalable,
+        human-centered solutions.
+    </p>
+    <br>
+    <p>
+        I prioritize clarity over complexity, iteration over perfection,
+        and measurable outcomes over activity.
     </p>
 </section>
 
-<section id="projects">
-    <h2>Experience</h2>
-
-    <div class="card">
-        <h3>Co-Founder – ForRest Mobile LLC</h3>
-        <p>Developed a mobile app addressing loneliness-driven anxiety and depression. 
-        Conducted market research, consumer trend analysis, and startup pitch development.</p>
+<section id="timeline">
+    <h2>Trajectory</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <strong>2023:</strong> Enterprise Consulting Intern – Data Systems
+        </div>
+        <div class="timeline-item">
+            <strong>2024:</strong> JPMC Engineering + Medical Supply Chain
+        </div>
+        <div class="timeline-item">
+            <strong>2025:</strong> Founder + Research PM Architect
+        </div>
+        <div class="timeline-item">
+            <strong>Next:</strong> Scaling systems at venture-backed level
+        </div>
     </div>
-
-    <div class="card">
-        <h3>Electrical Engineering Research – The Ohio State University</h3>
-        <p>Designed a 36-week project management training model. Built tracking tools 
-        improving timeline adherence by 20%.</p>
-    </div>
-
-    <div class="card">
-        <h3>Summer Experience Intern – J.P. Morgan Chase</h3>
-        <p>Engineered AWS configuration updates reducing app latency to 300ms. 
-        Collaborated on system reliability improvements and deployment.</p>
-    </div>
-
-    <div class="card">
-        <h3>Supply Chain Analyst – Wexner Medical Center</h3>
-        <p>Identified data loss points in inventory systems and designed a dual-step 
-        asset management improvement increasing accountability by 80%.</p>
-    </div>
-
 </section>
 
-<section id="skills">
-    <h2>Skills</h2>
-
-    <div class="skills">
-        <span>Microsoft365</span>
-        <span>AWS</span>
-        <span>AutoCAD</span>
-        <span>SolidWorks</span>
-        <span>Java</span>
-        <span>Python</span>
-        <span>SQL</span>
-        <span>MATLAB</span>
-        <span>Data Analysis</span>
-        <span>Process Optimization</span>
-        <span>Project Management</span>
-        <span>Product Development</span>
-    </div>
-
-</section>
-
-<section id="leadership">
-    <h2>Leadership</h2>
-
-    <div class="card">
-        <h3>VP of Recruitment – Builders Executive Board</h3>
-        <p>Lead ideation sessions, manage team recruitment strategy, 
-        and balance high-volume service work with academic excellence.</p>
-    </div>
-
-    <div class="card">
-        <h3>Business President – Underwater Robotics</h3>
-        <p>Manage $25,000+ sponsorship budget. Coordinate four engineering teams 
-        building autonomous submarines for international competition.</p>
-    </div>
-
+<section id="building">
+    <h2>Currently Building</h2>
+    <p>• Scalable recruiting systems for Builders</p>
+    <p>• AI-enabled workflow optimization concepts</p>
+    <p>• Systems frameworks for early-stage startup operations</p>
+    <br>
+    <button onclick="window.location.href='resume.pdf'">
+        Download Resume
+    </button>
 </section>
 
 <footer>
-    © 2026 Olivia A. Baine | Built with HTML & ambition
+    © 2026 Olivia A. Baine | Built intentionally.
 </footer>
+
+<script>
+// Scroll animation
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+            sec.classList.add("visible");
+        }
+    });
+});
+
+// Expandable cards
+document.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", () => {
+        const content = card.querySelector(".card-content");
+        content.style.display =
+            content.style.display === "block" ? "none" : "block";
+    });
+});
+
+// Animated metrics
+const counters = document.querySelectorAll(".metric");
+let started = false;
+
+window.addEventListener("scroll", () => {
+    const trigger = document.getElementById("impact").getBoundingClientRect().top;
+    if (!started && trigger < window.innerHeight - 100) {
+        started = true;
+        counters.forEach(counter => {
+            const target = +counter.getAttribute("data-target");
+            let count = 0;
+            const increment = target / 100;
+
+            const updateCount = () => {
+                if (count < target) {
+                    count += increment;
+                    counter.innerText = Math.floor(count);
+                    requestAnimationFrame(updateCount);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCount();
+        });
+    }
+});
+</script>
 
 </body>
 </html>
